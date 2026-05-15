@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build outputs
+client/dist/
+dist/
+
+# Environment variables (Sensitive)
+.env
+client/.env
+server/.env
+ai-service/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+ai-service/__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Misc
+.antigravityignore
+curl_out.json
